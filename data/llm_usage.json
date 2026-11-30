@@ -158,9 +158,9 @@
     "last_fail_at": "2026-11-29T21:52:25+08:00"
   },
   "deepseek-v4.1-flash-1017": {
-    "prompt_tokens": 403241,
-    "completion_tokens": 93761,
-    "total_tokens": 497002,
+    "prompt_tokens": 442153,
+    "completion_tokens": 104357,
+    "total_tokens": 546510,
     "fail_streak": 0,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41"
