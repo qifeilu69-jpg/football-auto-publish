@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:22:00.556568",
+  "total_articles": 3,
+  "articles": [
+    {
+      "index": 1,
+      "title": "国安0-1输拉查武里，中场换4人这操作你服吗",
+      "path": "/home/runner/work/_temp/output/2026-12-02/article-1-国安01输拉查武-977ce5.md",
+      "slug": "国安01输拉查武-977ce5",
+      "tags": [
+        "Beijing Guoan",
+        "Zhang Xizhe",
+        "0-1",
+        "substitution",
+        "old fans"
+      ],
+      "keywords": [
+        "Beijing Guoan",
+        "Zhang Xizhe",
+        "0-1",
+        "substitution",
+        "old fans"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "八卦趣事",
+      "topic_category": "战报比分",
+      "column_id": "world-cup-daily",
+      "column_name": "世界杯日报",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 2,
+      "title": "海港第6国安第8，J联赛包揽前四，中超这差距你服吗？",
+      "path": "/home/runner/work/_temp/output/2026-12-02/article-2-海港第6国安第8-908131.md",
+      "slug": "海港第6国安第8-908131",
+      "tags": [
+        "AFC Champions League Elite",
+        "Shanghai Port",
+        "Beijing Guoan",
+        "J.League",
+        "East Asia standings"
+      ],
+      "keywords": [
+        "AFC Champions League Elite",
+        "Shanghai Port",
+        "Beijing Guoan",
+        "J.League",
+        "East Asia standings"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "中国足球",
+      "column_id": "laoliu-hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 3,
+      "title": "曼城利物浦双线出击，世界杯死亡之组先爆大冷？",
+      "path": "/home/runner/work/_temp/output/2026-12-02/article-3-曼城利物浦双线出-fb3b96.md",
+      "slug": "曼城利物浦双线出-fb3b96",
+      "tags": [
+        "Manchester City",
+        "Liverpool",
+        "Chelsea",
+        "Barcelona",
+        "Atletico Madrid",
+        "World Cup"
+      ],
+      "keywords": [
+        "Manchester City",
+        "Liverpool",
+        "Chelsea",
+        "Barcelona",
+        "Atletico Madrid",
+        "World Cup"
+      ],
+      "images": [],
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "未分类",
+      "column_id": "hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": true,
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "interaction_bait_source": "template_fallback"
+    }
+  ],
+  "topics": [
+    {
+      "title": "国安收官战后张稀哲突然放话：每个人都只顾自己，这炮口对准谁？",
+      "angle": "赛季末的公开采访绝不是随口抱怨，一个在国安踢了十几年的老将选在最后一场说破，说明更衣室这一年积怨不浅，值得老球迷细品",
+      "keywords": [
+        "Zhang Xizhe",
+        "Beijing Guoan",
+        "locker room"
+      ],
+      "keywords_cn": [
+        "张稀哲",
+        "北京国安",
+        "更衣室"
+      ],
+      "content_type": "八卦趣事",
+      "score": 88,
+      "controversy_level": "high",
+      "target_emotion": "好奇",
+      "resonance_angle": "老球迷身份认同",
+      "series_id": "old-fan-night",
+      "why_pick": "老将公开放话带争议，国安老球迷群体会吵翻",
+      "_category": "冲突舆情",
+      "_column_id": "world-cup-daily",
+      "_column_name": "世界杯日报",
+      "_column_icon": "📰",
+      "_writing_style": "快讯集锦体",
+      "_style_detail": "像在看赛后集锦的文字版。按比赛分块，每块2-3句话+一个记忆点。快节奏有信息量有观点。开头一句话总结今天世界杯的主旋律。非世界杯期间可改为当日俱乐部比赛集锦。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末预测明天比赛：'明天XX对XX，你觉得谁能赢？评论区下注，我先来——...'",
+      "_topic_domain": "世界杯日报",
+      "_topic_guidance": "当天世界杯比赛的高光时刻、冷门结果、名场面汇总。像赛后集锦的文字版，给下班没看球的读者补课。覆盖当天世界杯关键节点，每场2-3句话抓重点，开头一句话总结今天的'主旋律'。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-0"
+    },
+    {
+      "title": "没想到亚冠积分榜上，韩国三队竟然集体掉出晋级区",
+      "angle": "一向被我们当成亚洲标杆的K联赛这次集体哑火，反倒是中超两队还攥着出线主动权——别急着嘲，先看清亚洲格局真变了",
+      "keywords": [
+        "AFC Champions League",
+        "K-League",
+        "Shanghai Port"
+      ],
+      "keywords_cn": [
+        "亚冠精英",
+        "韩国球队",
+        "上海海港"
+      ],
+      "content_type": "热点球评",
+      "score": 85,
+      "controversy_level": "medium",
+      "target_emotion": "震惊",
+      "resonance_angle": "国足情结",
+      "series_id": "无",
+      "why_pick": "反常识数据：韩国三队集体掉队，中外对比有共鸣",
+      "_category": "战报比分",
+      "_column_id": "laoliu-hot-take",
+      "_column_name": "老六辣评",
+      "_column_icon": "🔥",
+      "_writing_style": "脱口秀吐槽体",
+      "_style_detail": "像足球吐槽大会的单人版。开篇直接开火，用事实当子弹。可以有情绪但不能只有情绪——每句吐槽后面跟一句事实依据。节奏像脱口秀，有铺垫有爆点。结尾让人想截图转发。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末站队：'同意我的扣1，觉得我在瞎说的扣2，评论区见——别光扣数字，带理由来辩。'",
+      "_topic_domain": "足球热点辣评",
+      "_topic_guidance": "当天最热的一个足球话题，给出老六的犀利观点。可以怼人、可以拆台、可以力排众议。但要基于事实，怼得有道理。适合：某队的迷之操作、某球员的争议表现、某教练的神奇换人、某媒体的双标报道。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-1"
+    },
+    {
+      "title": "曼城利物浦双线出击，世界杯死亡之组先爆大冷？",
+      "content_type": "热点球评",
+      "_batch_name": "晚间",
+      "_is_prediction": true
+    }
+  ],
+  "data_sources": {},
+  "supply_layers": {
+    "total": 2,
+    "counts": {
+      "一级·确定性": 0,
+      "二级·突发": 2,
+      "三级·软性": 0
+    },
+    "ratios": {
+      "一级·确定性": 0.0,
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
+    },
+    "targets": {
+      "一级·确定性": 30.0,
+      "二级·突发": 50.0,
+      "三级·软性": 20.0
+    },
+    "deviations": {
+      "一级·确定性": -30.0,
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
+    },
+    "unclassified": 0
+  },
+  "degrade_events": [
+    {
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
+      "数量": 1
+    },
+    {
+      "环节": "互动引导兜底",
+      "原因": "缺 关注引导",
+      "处置": "保存侧模板兜底注入",
+      "数量": 1
+    }
+  ],
+  "type": "match_analysis",
+  "quota": {
+    "batch": "evening",
+    "max_articles": 2,
+    "uplifted": false,
+    "reason": null,
+    "requested_reason": null,
+    "normal_max": 2,
+    "uplift_max": 2,
+    "weekly_limit": 2,
+    "weekly_used": 0,
+    "detail": "常态 2 篇（该批次不加发）",
+    "source": "策略手册 第五章 / 完善计划 12.1"
+  },
+  "ranker_mode": "rule",
+  "batches_completed": [
+    "evening"
+  ],
+  "last_batch": "evening",
+  "last_updated": "2026-12-02 16:22:00"
+}
