@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30 16:55",
-  "ok": true,
+  "generated_at": "2026-12-02 16:22",
+  "ok": false,
   "checks": [
     {
       "item": "成稿标题零硬违规（近14天）",
       "ok": true,
       "skipped": false,
-      "total": 37,
+      "total": 33,
       "violations": [],
       "r11": 0,
       "detail": [
-        "近 14 天成稿标题 37 条，硬违规（0 分）0 条",
+        "近 14 天成稿标题 33 条，硬违规（0 分）0 条",
         "零硬违规 ✅",
         ""
       ]
@@ -20,12 +20,12 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 37,
-      "passed": 37,
+      "total": 33,
+      "passed": 33,
       "rate": 1.0,
       "fails": [],
       "detail": [
-        "近 14 天成稿 37 条，合规（≥60 分）37 条，通过率 100.0%（目标≥90%）",
+        "近 14 天成稿 33 条，合规（≥60 分）33 条，通过率 100.0%（目标≥90%）",
         "达标 ✅",
         "无未达标样例"
       ]
@@ -57,20 +57,28 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 986,
-      "with_src": 172,
-      "rate": 0.1744,
+      "total": 987,
+      "with_src": 173,
+      "rate": 0.1753,
       "detail": [
-        "成稿 986 条，带来源 172 条，覆盖率 17.4%（目标 100%）",
+        "成稿 987 条，带来源 173 条，覆盖率 17.5%（目标 100%）",
         "⚠️ 未达标（存量缺口，告警不阻断；口径与 audit_isolation D 一致）"
       ]
     },
     {
       "item": "一致性校验拦截率可统计",
-      "ok": true,
-      "skipped": true,
+      "ok": false,
+      "skipped": false,
+      "events": 1,
+      "blocking_checks": 0,
+      "rejects": 0,
+      "warn_only": 1,
+      "reject_rate": null,
+      "reject_rate_display": "未接入",
+      "has_records": true,
       "detail": [
-        "consistency_stats 台账暂无运行记录，机制就绪，本项跳过"
+        "硬校验 0 次，打回 0 次，拦截率 未接入；warn-only 1 次",
+        "❌ 有事件但无 blocking 记录，拦截率不可算"
       ]
     },
     {
@@ -100,14 +108,16 @@
       "runs": 5,
       "days_covered": 1,
       "dates": [
-        "2026-11-30"
+        "2026-12-02"
       ],
-      "checked": 18,
+      "checked": 21,
       "dropped": 0,
       "unknown": 0,
       "over_limit_runs": 0,
       "over_limit": [],
       "missing_days": [
+        "2026-12-01",
+        "2026-11-30",
         "2026-11-29",
         "2026-11-28",
         "2026-11-27",
@@ -118,9 +128,7 @@
         "2026-11-22",
         "2026-11-21",
         "2026-11-20",
-        "2026-11-19",
-        "2026-11-18",
-        "2026-11-17"
+        "2026-11-19"
       ],
       "violation_records": [],
       "detail": [
@@ -135,9 +143,9 @@
       "advisory": true,
       "skipped": false,
       "hits": [],
-      "total": 37,
+      "total": 33,
       "detail": [
-        "近 14 天成稿 37 条，命中赛果播报式 0 条 ✅"
+        "近 14 天成稿 33 条，命中赛果播报式 0 条 ✅"
       ]
     },
     {
@@ -161,5 +169,7 @@
       ]
     }
   ],
-  "hard_failed": []
+  "hard_failed": [
+    "一致性校验拦截率可统计"
+  ]
 }
