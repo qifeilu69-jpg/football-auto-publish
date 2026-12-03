@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03 12:14",
-  "ok": true,
+  "generated_at": "2026-12-03 20:58",
+  "ok": false,
   "checks": [
     {
       "item": "成稿标题零硬违规（近14天）",
       "ok": true,
       "skipped": false,
-      "total": 32,
+      "total": 35,
       "violations": [],
       "r11": 0,
       "detail": [
-        "近 14 天成稿标题 32 条，硬违规（0 分）0 条",
+        "近 14 天成稿标题 35 条，硬违规（0 分）0 条",
         "零硬违规 ✅",
         ""
       ]
@@ -20,12 +20,12 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 32,
-      "passed": 31,
-      "rate": 0.9688,
+      "total": 35,
+      "passed": 34,
+      "rate": 0.9714,
       "fails": [],
       "detail": [
-        "近 14 天成稿 32 条，合规（≥60 分）31 条，通过率 96.9%（目标≥90%）",
+        "近 14 天成稿 35 条，合规（≥60 分）34 条，通过率 97.1%（目标≥90%）",
         "达标 ✅",
         "无未达标样例"
       ]
@@ -57,20 +57,28 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 990,
-      "with_src": 175,
-      "rate": 0.1768,
+      "total": 993,
+      "with_src": 177,
+      "rate": 0.1782,
       "detail": [
-        "成稿 990 条，带来源 175 条，覆盖率 17.7%（目标 100%）",
+        "成稿 993 条，带来源 177 条，覆盖率 17.8%（目标 100%）",
         "⚠️ 未达标（存量缺口，告警不阻断；口径与 audit_isolation D 一致）"
       ]
     },
     {
       "item": "一致性校验拦截率可统计",
-      "ok": true,
-      "skipped": true,
+      "ok": false,
+      "skipped": false,
+      "events": 1,
+      "blocking_checks": 0,
+      "rejects": 0,
+      "warn_only": 1,
+      "reject_rate": null,
+      "reject_rate_display": "未接入",
+      "has_records": true,
       "detail": [
-        "consistency_stats 台账暂无运行记录，机制就绪，本项跳过"
+        "硬校验 0 次，打回 0 次，拦截率 未接入；warn-only 1 次",
+        "❌ 有事件但无 blocking 记录，拦截率不可算"
       ]
     },
     {
@@ -102,9 +110,9 @@
       "dates": [
         "2026-12-03"
       ],
-      "checked": 39,
+      "checked": 18,
       "dropped": 0,
-      "unknown": 2,
+      "unknown": 0,
       "over_limit_runs": 0,
       "over_limit": [],
       "missing_days": [
@@ -124,7 +132,7 @@
       ],
       "violation_records": [],
       "detail": [
-        "近 14 天闸门运行 5 次，覆盖 1/14 天；剔除超时效 0 条，未知 2 条",
+        "近 14 天闸门运行 5 次，覆盖 1/14 天；剔除超时效 0 条，未知 0 条",
         "台账尚未满 14 天（累计 1 天，持续累积中）",
         "无「已知时效>上限仍保留」✅"
       ]
@@ -137,9 +145,9 @@
       "hits": [
         "2026-12-02 国安0-1输拉查武里，中场换4人这操作你服吗"
       ],
-      "total": 32,
+      "total": 35,
       "detail": [
-        "近 14 天成稿 32 条，命中赛果播报式 1 条（规则生效前存量，随窗口滚出）",
+        "近 14 天成稿 35 条，命中赛果播报式 1 条（规则生效前存量，随窗口滚出）",
         "2026-12-02 国安0-1输拉查武里，中场换4人这操作你服吗"
       ]
     },
@@ -164,5 +172,7 @@
       ]
     }
   ],
-  "hard_failed": []
+  "hard_failed": [
+    "一致性校验拦截率可统计"
+  ]
 }
