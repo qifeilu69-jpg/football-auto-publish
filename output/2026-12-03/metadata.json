@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T04:14:48.212098",
-  "total_articles": 3,
+  "generated_at": "2026-12-03T12:58:45.066772",
+  "total_articles": 6,
   "articles": [
     {
       "index": 1,
@@ -103,157 +103,264 @@
       "is_recap": false,
       "supply_layer": "三级·软性",
       "interaction_bait_source": "template_fallback"
+    },
+    {
+      "index": 1,
+      "title": "中超亚冠名额被澳超反超？没想到2028年改制先动了咱的奶酪",
+      "path": "/home/runner/work/_temp/output/2026-12-03/article-1-中超亚冠名额被澳-7a15c2.md",
+      "slug": "中超亚冠名额被澳-7a15c2",
+      "tags": [
+        "AFC Champions League",
+        "CSL",
+        "A-League",
+        "quota",
+        "2028/29"
+      ],
+      "keywords": [
+        "AFC Champions League",
+        "CSL",
+        "A-League",
+        "quota",
+        "2028/29"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "转会资讯",
+      "topic_category": "转会官宣",
+      "column_id": "world-cup-daily",
+      "column_name": "世界杯日报",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 2,
+      "title": "特鲁西埃走进沈阳校园，没想到他一句话又戳中国足老伤口",
+      "path": "/home/runner/work/_temp/output/2026-12-03/article-2-特鲁西埃走进沈阳-ed1ddd.md",
+      "slug": "特鲁西埃走进沈阳-ed1ddd",
+      "tags": [
+        "Troussier",
+        "Shenyang",
+        "youth football",
+        "Chinese football",
+        "World Cup 2030"
+      ],
+      "keywords": [
+        "Troussier",
+        "Shenyang",
+        "youth football",
+        "Chinese football",
+        "World Cup 2030"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "八卦趣事",
+      "topic_category": "中国足球",
+      "column_id": "laoliu-hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 3,
+      "title": "意大利碰比利时，克罗地亚阿根廷谁先崩？",
+      "path": "/home/runner/work/_temp/output/2026-12-03/article-3-意大利碰比利时克-c0108b.md",
+      "slug": "意大利碰比利时克-c0108b",
+      "tags": [
+        "World Cup",
+        "Italy vs Belgium",
+        "Croatia vs Argentina",
+        "Brazil vs Morocco",
+        "Chelsea vs Liverpool"
+      ],
+      "keywords": [
+        "World Cup",
+        "Italy vs Belgium",
+        "Croatia vs Argentina",
+        "Brazil vs Morocco",
+        "Chelsea vs Liverpool"
+      ],
+      "images": [],
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "未分类",
+      "column_id": "hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": true,
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "interaction_bait_source": "template_fallback"
     }
   ],
   "topics": [
     {
-      "title": "曼联水晶宫同天换帅同吞三连败，这巧合背后谁更绝望？",
-      "angle": "两支球队同一天换帅、同样三连败一分未得、稳居第19和第20——这不是巧合，是两家俱乐部管理层的照镜子。换帅如换刀？换完发现刀把还在别人手里。",
+      "title": "张玉宁离队还没敲定？这下家要是真成了谁能想到",
+      "angle": "博主爆料张玉宁离队未完全敲定，一旦真走人下家会让人意外。转会窗最大悬念，本土前锋的下一站在哪，牵动国安和整个中超格局。",
       "keywords": [
-        "Manchester United",
-        "Crystal Palace",
-        "manager change",
-        "relegation"
-      ],
-      "keywords_cn": [
-        "曼联",
-        "水晶宫",
-        "换帅",
-        "保级"
-      ],
-      "content_type": "热点球评",
-      "score": 92,
-      "controversy_level": "high",
-      "target_emotion": "震惊",
-      "resonance_angle": "名帅名宿沉浮",
-      "series_id": "无",
-      "why_pick": "同天换帅同吞三连败的镜像巧合太有戏剧性",
-      "_category": "转会官宣",
-      "_column_id": "wu-jian-kuai-xun",
-      "_column_name": "午间快讯",
-      "_column_icon": "⚡",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末放一个投票：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "午间",
-      "_batch_time": "12:00",
-      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
-      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
-      "_rank_id": "topic-0"
-    },
-    {
-      "title": "张玉宁若真离队，下家竟让所有人意外？这步棋图什么",
-      "angle": "博主爆料张玉宁离队未完全敲定，但下家会让大家非常意外。一个当打之年的中锋，离开国安意味着什么？是追求出场时间还是另有隐情，这背后是中超生态的缩影。",
-      "keywords": [
-        "Zhang Yuning",
-        "Beijing Guoan",
+        "zhang yuning",
+        "beijing guoan",
         "transfer",
-        "CSL"
+        "striker",
+        "csL"
       ],
       "keywords_cn": [
         "张玉宁",
         "北京国安",
         "转会",
+        "本土前锋",
         "中超"
       ],
       "content_type": "转会资讯",
-      "score": 85,
-      "controversy_level": "high",
+      "score": 82,
+      "controversy_level": "medium",
       "target_emotion": "好奇",
-      "resonance_angle": "国足情结",
+      "resonance_angle": "无",
       "series_id": "无",
-      "why_pick": "国足中锋去向牵动老球迷神经，下家悬念足",
+      "why_pick": "本土头牌转会悬念，评论区必吵翻天",
       "_category": "转会官宣",
-      "_column_id": "re-dian-su-ping",
-      "_column_name": "热点速评",
+      "_column_id": "world-cup-daily",
+      "_column_name": "世界杯日报",
+      "_column_icon": "📰",
+      "_writing_style": "快讯集锦体",
+      "_style_detail": "像在看赛后集锦的文字版。按比赛分块，每块2-3句话+一个记忆点。快节奏有信息量有观点。开头一句话总结今天世界杯的主旋律。非世界杯期间可改为当日俱乐部比赛集锦。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末预测明天比赛：'明天XX对XX，你觉得谁能赢？评论区下注，我先来——...'",
+      "_topic_domain": "世界杯日报",
+      "_topic_guidance": "当天世界杯比赛的高光时刻、冷门结果、名场面汇总。像赛后集锦的文字版，给下班没看球的读者补课。覆盖当天世界杯关键节点，每场2-3句话抓重点，开头一句话总结今天的'主旋律'。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-0"
+    },
+    {
+      "title": "没想到特鲁西埃又回中国了，这次他扎进沈阳校园说梦话？",
+      "angle": "特鲁西埃走进沈阳校园谈中国队重返世界杯，这位当年执教日本、带过中国足球的老熟人一开口就是大话。犀利点：光喊梦想没用，青训扎根才是真功夫，但这份执念值得敬一杯。",
+      "keywords": [
+        "philippe troussier",
+        "shenyang",
+        "china national team",
+        "world cup",
+        "youth training"
+      ],
+      "keywords_cn": [
+        "特鲁西埃",
+        "沈阳校园",
+        "国足",
+        "世界杯",
+        "青训"
+      ],
+      "content_type": "八卦趣事",
+      "score": 88,
+      "controversy_level": "medium",
+      "target_emotion": "怀旧",
+      "resonance_angle": "国足情结",
+      "series_id": "guozu-chronicle",
+      "why_pick": "老熟人名帅+国足世界杯执念，情怀拉满",
+      "_category": "中国足球",
+      "_column_id": "laoliu-hot-take",
+      "_column_name": "老六辣评",
       "_column_icon": "🔥",
-      "_writing_style": "赛后快刀体",
-      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
+      "_writing_style": "脱口秀吐槽体",
+      "_style_detail": "像足球吐槽大会的单人版。开篇直接开火，用事实当子弹。可以有情绪但不能只有情绪——每句吐槽后面跟一句事实依据。节奏像脱口秀，有铺垫有爆点。结尾让人想截图转发。",
       "_word_count_range": [
         400,
         600
       ],
       "_interaction_type": "side_taking_vote",
-      "_interaction_guidance": "文末说：'觉得我说得对的扣1，觉得我太极端的扣2，我先来：我扣1，因为...'",
-      "_topic_domain": "足球热点评论",
-      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "午间",
-      "_batch_time": "12:00",
-      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
-      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_interaction_guidance": "文末站队：'同意我的扣1，觉得我在瞎说的扣2，评论区见——别光扣数字，带理由来辩。'",
+      "_topic_domain": "足球热点辣评",
+      "_topic_guidance": "当天最热的一个足球话题，给出老六的犀利观点。可以怼人、可以拆台、可以力排众议。但要基于事实，怼得有道理。适合：某队的迷之操作、某球员的争议表现、某教练的神奇换人、某媒体的双标报道。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
       "_rank_id": "topic-1"
     },
     {
-      "title": "万项妈妈晒私信辱骂截图，孩子留洋这条路咋就这么难？",
-      "angle": "万项妈妈感谢星辉给了生活费安家、给了编制、免费送出国加入红星，转头却遭私信辱骂。一个U17孩子的留洋路，家长到底做错了什么？中国足球的舆论环境，比球场上的对手更可怕。",
+      "title": "22岁韩嘉文替补27分钟绝杀，这球他哽咽着献给了谁？",
+      "angle": "申花1-0柴桢，韩嘉文替补登场27分钟2射2正打进制胜球，赛后哽咽把进球献给恩师。小人物逆袭+师徒情，比外援大牌更戳人。",
       "keywords": [
-        "Wan Xiang",
-        "youth football",
-        "Red Star",
-        "online abuse"
+        "han jiawen",
+        "shanghai shenhua",
+        "afc champions league two",
+        "substitute",
+        "winner"
       ],
       "keywords_cn": [
-        "万项",
-        "青训留洋",
-        "红星",
-        "网络暴力"
+        "韩嘉文",
+        "上海申花",
+        "亚冠二",
+        "替补绝杀",
+        "恩师"
       ],
-      "content_type": "八卦趣事",
-      "score": 88,
-      "controversy_level": "high",
-      "target_emotion": "愤怒",
-      "resonance_angle": "国足情结",
+      "content_type": "热点球评",
+      "score": 85,
+      "controversy_level": "low",
+      "target_emotion": "感动",
+      "resonance_angle": "老球迷身份认同",
       "series_id": "无",
-      "why_pick": "留洋家庭遭网暴，戳中青训舆论痛点有共鸣",
-      "_category": "中国足球",
-      "_column_id": "wu-jian-kuai-xun",
-      "_column_name": "午间快讯",
-      "_column_icon": "⚡",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
+      "why_pick": "小将绝杀+师徒情深，故事性足有温度",
+      "_category": "战报比分",
+      "_column_id": "world-cup-daily",
+      "_column_name": "世界杯日报",
+      "_column_icon": "📰",
+      "_writing_style": "快讯集锦体",
+      "_style_detail": "像在看赛后集锦的文字版。按比赛分块，每块2-3句话+一个记忆点。快节奏有信息量有观点。开头一句话总结今天世界杯的主旋律。非世界杯期间可改为当日俱乐部比赛集锦。",
       "_word_count_range": [
-        300,
-        500
+        400,
+        600
       ],
       "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末放一个投票：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "午间",
-      "_batch_time": "12:00",
-      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
-      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_interaction_guidance": "文末预测明天比赛：'明天XX对XX，你觉得谁能赢？评论区下注，我先来——...'",
+      "_topic_domain": "世界杯日报",
+      "_topic_guidance": "当天世界杯比赛的高光时刻、冷门结果、名场面汇总。像赛后集锦的文字版，给下班没看球的读者补课。覆盖当天世界杯关键节点，每场2-3句话抓重点，开头一句话总结今天的'主旋律'。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
       "_rank_id": "topic-2"
     },
     {
-      "title": "当年国足快马如今跑不动了？爷青回这杯酒你干不干？",
-      "content_type": "人物故事",
-      "_column_name": "人物故事",
-      "_from_reservoir": true
+      "title": "意大利碰比利时，克罗地亚阿根廷谁先崩？",
+      "content_type": "热点球评",
+      "_batch_name": "晚间",
+      "_is_prediction": true
     }
   ],
   "data_sources": {},
   "supply_layers": {
-    "total": 3,
+    "total": 2,
     "counts": {
       "一级·确定性": 0,
       "二级·突发": 2,
-      "三级·软性": 1
+      "三级·软性": 0
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 66.7,
-      "三级·软性": 33.3
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -262,8 +369,8 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 16.7,
-      "三级·软性": 13.3
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
     },
     "unclassified": 0
   },
@@ -283,22 +390,23 @@
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "noon",
-    "max_articles": 3,
-    "uplifted": true,
-    "reason": "thursday_boost",
+    "batch": "evening",
+    "max_articles": 2,
+    "uplifted": false,
+    "reason": null,
     "requested_reason": "thursday_boost",
     "normal_max": 2,
-    "uplift_max": 3,
+    "uplift_max": 2,
     "weekly_limit": 2,
     "weekly_used": 1,
-    "detail": "加发 3 篇（原因 thursday_boost，周内 1/2）",
+    "detail": "常态 2 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1"
   },
-  "ranker_mode": "llm",
+  "ranker_mode": "rule",
   "batches_completed": [
+    "evening",
     "noon"
   ],
-  "last_batch": "noon",
-  "last_updated": "2026-12-03 12:14:48"
+  "last_batch": "evening",
+  "last_updated": "2026-12-03 20:58:45"
 }
