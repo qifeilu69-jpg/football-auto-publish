@@ -108,19 +108,19 @@
     "prompt_tokens": 81829,
     "completion_tokens": 35820,
     "total_tokens": 434749,
-    "fail_streak": 1,
+    "fail_streak": 2,
     "free_quota_pct": 60.7,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-05T16:22:01+08:00"
+    "last_fail_at": "2026-12-05T21:43:53+08:00"
   },
   "mimo-v2.6-pro": {
-    "prompt_tokens": 80547,
-    "completion_tokens": 39491,
-    "total_tokens": 468459,
+    "prompt_tokens": 86620,
+    "completion_tokens": 42634,
+    "total_tokens": 477675,
     "fail_streak": 0,
     "free_quota_pct": 59.1,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-03T20:56:01+08:00"
+    "last_fail_at": "2026-12-05T21:41:54+08:00"
   },
   "deepseek-v4.1-flash": {
     "prompt_tokens": 500655,
@@ -134,33 +134,33 @@
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0,
-    "fail_streak": 9,
+    "fail_streak": 10,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-03T20:56:55+08:00"
+    "last_fail_at": "2026-12-05T21:42:35+08:00"
   },
   "kimi-k3.1-pro-highspeed": {
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0,
-    "fail_streak": 9,
+    "fail_streak": 10,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-03T20:57:14+08:00"
+    "last_fail_at": "2026-12-05T21:43:03+08:00"
   },
   "minimax-m3.1-flash": {
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0,
-    "fail_streak": 9,
+    "fail_streak": 10,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-03T20:57:41+08:00"
+    "last_fail_at": "2026-12-05T21:43:19+08:00"
   },
   "deepseek-v4.1-flash-1017": {
-    "prompt_tokens": 549744,
-    "completion_tokens": 128703,
-    "total_tokens": 678447,
+    "prompt_tokens": 557383,
+    "completion_tokens": 129155,
+    "total_tokens": 686538,
     "fail_streak": 0,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41"
