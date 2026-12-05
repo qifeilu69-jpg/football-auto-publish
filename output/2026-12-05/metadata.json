@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T08:22:53.527366",
-  "total_articles": 2,
+  "generated_at": "2026-12-05T13:44:45.194341",
+  "total_articles": 4,
   "articles": [
     {
       "index": 1,
@@ -74,98 +74,122 @@
       "is_prediction": false,
       "is_recap": false,
       "supply_layer": "二级·突发"
+    },
+    {
+      "index": 1,
+      "title": "张玉宁续约30天后竟然生变？山东泰山这步棋我们没看懂",
+      "path": "/home/runner/work/_temp/output/2026-12-05/article-1-张玉宁续约30天-fecbca.md",
+      "slug": "张玉宁续约30天-fecbca",
+      "tags": [
+        "ZhangYuning",
+        "GuoanTransfer",
+        "ShandongTaishan",
+        "CSLTransferWindow",
+        "ChineseFootball"
+      ],
+      "keywords": [
+        "ZhangYuning",
+        "GuoanTransfer",
+        "ShandongTaishan",
+        "CSLTransferWindow",
+        "ChineseFootball"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "转会资讯",
+      "topic_category": "转会官宣",
+      "column_id": "wu-jian-kuai-xun",
+      "column_name": "午间快讯",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 2,
+      "title": "当年那个追风少年如今跑不动了，你还记得他吗？",
+      "path": "/home/runner/work/_temp/output/2026-12-05/article-2-当年那个追风少年-107f1c.md",
+      "slug": "当年那个追风少年-107f1c",
+      "tags": [
+        "retired footballer",
+        "nostalgia",
+        "amateur football",
+        "Chinese football memory"
+      ],
+      "keywords": [
+        "retired footballer",
+        "nostalgia",
+        "amateur football",
+        "Chinese football memory"
+      ],
+      "images": [],
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "人物故事",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "人物故事",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "interaction_bait_source": "template_fallback"
     }
   ],
   "topics": [
     {
-      "title": "没想到巴萨会看上他？外网球迷：第一次见这么有天赋的中国球员",
-      "angle": "巴萨传出有意赵松源，外网第一次为中国球员炸锅——与其急着喊下一个姚明，不如冷静看看这条留洋路到底靠不靠谱",
+      "title": "张玉宁可能离队？泰山只是简单了解，国安这锋线到底还留不留人",
+      "angle": "媒体人爆料张玉宁或离队、泰山仅简单了解未实操。国安锋线核心的去留牵动转会窗神经，但泰山这种'了解不实操'的态度本身就是个信号——是真有意还是抬价？老球迷看转会窗二十年，这种试探最耐人寻味。",
       "keywords": [
-        "Barcelona",
-        "Zhao Songyuan",
-        "Chinese player",
-        "La Masia",
-        "transfer rumor"
+        "zhang yulong",
+        "beijing guoan",
+        "shandong taishan",
+        "transfer"
       ],
       "keywords_cn": [
-        "巴萨",
-        "赵松源",
-        "中国球员",
-        "转会传闻",
-        "留洋"
+        "张玉宁",
+        "北京国安",
+        "山东泰山",
+        "转会"
       ],
       "content_type": "转会资讯",
-      "score": 86,
+      "score": 82,
       "controversy_level": "medium",
       "target_emotion": "好奇",
       "resonance_angle": "国足情结",
       "series_id": "无",
-      "why_pick": "巴萨点名中国球员，外网热议稀缺性强",
+      "why_pick": "国脚前锋转会动向牵动球迷神经",
       "_category": "转会官宣",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
+      "_column_id": "wu-jian-kuai-xun",
+      "_column_name": "午间快讯",
+      "_column_icon": "⚡",
       "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
+      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
       "_word_count_range": [
         300,
         500
       ],
       "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末放一个关于文中某条消息的预测性投票（比如'你觉得XX这笔转会能成吗？'），选项A/B，自己先给判断。",
+      "_interaction_guidance": "文末放一个投票：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
       "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
+      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
       "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
       "_rank_id": "topic-0"
     },
     {
-      "title": "初代归化难道就这么散了？李可考虑退役，洛国富艾克森已挂靴",
-      "angle": "一代归化潮到头了：李可被动脉栓塞拖了四五年，艾克森洛国富挂靴、阿兰费南多淡出——中国足球这笔豪赌该算总账了，别再自欺欺人",
-      "keywords": [
-        "Li Ke",
-        "naturalization",
-        "China national team",
-        "Elkeson",
-        "Lo Guofu"
-      ],
-      "keywords_cn": [
-        "李可",
-        "归化球员",
-        "国足",
-        "艾克森",
-        "洛国富"
-      ],
-      "content_type": "八卦趣事",
-      "score": 93,
-      "controversy_level": "high",
-      "target_emotion": "怀旧",
-      "resonance_angle": "国足情结",
-      "series_id": "guozu-chronicle",
-      "why_pick": "初代归化集体落幕，国足情结拉满",
-      "_category": "中国足球",
-      "_column_id": "hua-ti-lei-tai",
-      "_column_name": "话题擂台",
-      "_column_icon": "🥊",
-      "_writing_style": "烧烤摊辩论体",
-      "_style_detail": "先摆出争议话题（一句话定调）→ 正方观点（2-3个论据）→ 反方观点（2-3个论据）→ 老六站队（亮明态度+核心论据）→ 邀请读者站队。语气像烧烤摊上和朋友抬杠，可以激动但不说脏话。必须给双方都有说话的机会，但最后必须有你自己的态度。",
-      "_word_count_range": [
-        400,
-        600
-      ],
-      "_interaction_type": "side_taking_vote",
-      "_interaction_guidance": "文末明确说'评论区站队——支持XX的扣1，反对的扣2，我先来：我站[1/2]，因为...'",
-      "_topic_domain": "足球争议话题",
-      "_topic_guidance": "一个有争议的足球话题，列出正反两方观点，最后给出老六的站队并说明理由。话题要能让读者看完后立刻想去评论区表态。适合的话题：'XX该不该下课''XX转会到底值不值''VAR到底该不该废除'等。",
-      "_data_source_hint": "gzh_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-1"
+      "title": "当年那个追风少年如今跑不动了，你还记得他吗？",
+      "content_type": "人物故事",
+      "_column_name": "人物故事",
+      "_from_reservoir": true
     }
   ],
   "data_sources": {},
@@ -173,13 +197,13 @@
     "total": 2,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 2,
-      "三级·软性": 0
+      "二级·突发": 1,
+      "三级·软性": 1
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 100.0,
-      "三级·软性": 0.0
+      "二级·突发": 50.0,
+      "三级·软性": 50.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -188,8 +212,8 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 50.0,
-      "三级·软性": -20.0
+      "二级·突发": 0.0,
+      "三级·软性": 30.0
     },
     "unclassified": 0
   },
@@ -199,11 +223,17 @@
       "原因": "本批无可用赛程选题（源不可用或无匹配）",
       "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
       "数量": 1
+    },
+    {
+      "环节": "互动引导兜底",
+      "原因": "缺 关注引导",
+      "处置": "保存侧模板兜底注入",
+      "数量": 1
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
+    "batch": "noon",
     "max_articles": 2,
     "uplifted": false,
     "reason": null,
@@ -215,10 +245,11 @@
     "detail": "常态 2 篇",
     "source": "策略手册 第五章 / 完善计划 12.1"
   },
-  "ranker_mode": "llm",
+  "ranker_mode": "rule",
   "batches_completed": [
-    "morning"
+    "morning",
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-05 16:22:53"
+  "last_batch": "noon",
+  "last_updated": "2026-12-05 21:44:45"
 }
