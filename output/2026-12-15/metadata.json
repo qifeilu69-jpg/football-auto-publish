@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:12:46.044233",
+  "total_articles": 2,
+  "articles": [
+    {
+      "index": 2,
+      "title": "原来国足办一场热身这么讲究，赛前7天连场子都不能动？",
+      "path": "/home/runner/work/_temp/output/2026-12-15/article-2-原来国足办一场热-406b2e.md",
+      "slug": "原来国足办一场热-406b2e",
+      "tags": [
+        "China national football team",
+        "international friendly",
+        "U-22",
+        "stadium requirements",
+        "2027"
+      ],
+      "keywords": [
+        "China national football team",
+        "international friendly",
+        "U-22",
+        "stadium requirements",
+        "2027"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "中国足球",
+      "column_id": "laoliu-hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 3,
+      "title": "曼城打第四级别千万别大意，萨拉戈萨主场专咬豪门",
+      "path": "/home/runner/work/_temp/output/2026-12-15/article-3-曼城打第四级别千-4bb6c2.md",
+      "slug": "曼城打第四级别千-4bb6c2",
+      "tags": [
+        "football prediction",
+        "Manchester City",
+        "Barcelona",
+        "Liverpool",
+        "Napoli",
+        "Atletico Madrid",
+        "Cup upset"
+      ],
+      "keywords": [
+        "football prediction",
+        "Manchester City",
+        "Barcelona",
+        "Liverpool",
+        "Napoli",
+        "Atletico Madrid",
+        "Cup upset"
+      ],
+      "images": [],
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "未分类",
+      "column_id": "hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": true,
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "interaction_bait_source": "template_fallback"
+    }
+  ],
+  "topics": [
+    {
+      "title": "没想到哈兰德竟成拉波尔塔头号目标，曼城一受罚巴萨就敢抢",
+      "angle": "塞尔电台曝拉波尔塔把哈兰德列为最想签球员，触发条件是曼城受罚。老六立场：这不是战术需求，是巴萨财政窟窿+政治需要的豪赌，真敢签风险极大。",
+      "keywords": [
+        "Haaland",
+        "Barcelona",
+        "Manchester City",
+        "transfer",
+        "Laporta"
+      ],
+      "keywords_cn": [
+        "哈兰德",
+        "巴萨",
+        "曼城",
+        "转会",
+        "拉波尔塔"
+      ],
+      "content_type": "转会资讯",
+      "score": 91,
+      "controversy_level": "high",
+      "target_emotion": "好奇",
+      "resonance_angle": "名帅名宿沉浮",
+      "series_id": "无",
+      "why_pick": "豪门+顶级中锋+触发条件戏码，转会窗最大瓜",
+      "_category": "转会官宣",
+      "_column_id": "world-cup-daily",
+      "_column_name": "世界杯日报",
+      "_column_icon": "📰",
+      "_writing_style": "快讯集锦体",
+      "_style_detail": "像在看赛后集锦的文字版。按比赛分块，每块2-3句话+一个记忆点。快节奏有信息量有观点。开头一句话总结今天世界杯的主旋律。非世界杯期间可改为当日俱乐部比赛集锦。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末预测明天比赛：'明天XX对XX，你觉得谁能赢？评论区下注，我先来——...'",
+      "_topic_domain": "世界杯日报",
+      "_topic_guidance": "当天世界杯比赛的高光时刻、冷门结果、名场面汇总。像赛后集锦的文字版，给下班没看球的读者补课。覆盖当天世界杯关键节点，每场2-3句话抓重点，开头一句话总结今天的'主旋律'。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-0"
+    },
+    {
+      "title": "国足跨洲附加赛改成7争2，凭啥南美非洲还各加一个名额",
+      "angle": "世界杯跨洲附加赛扩军成7队争2席，国足突围难度肉眼可见上升。老六观点：这不是单纯的名额问题，是亚洲球队在世界版图里的话语权又被稀释，我们这代人盼出线的执念又要多等一届。",
+      "keywords": [
+        "China national team",
+        "World Cup",
+        "playoff",
+        "qualification",
+        "AFC"
+      ],
+      "keywords_cn": [
+        "国足",
+        "世界杯",
+        "附加赛",
+        "世预赛",
+        "出线"
+      ],
+      "content_type": "热点球评",
+      "score": 88,
+      "controversy_level": "high",
+      "target_emotion": "愤怒",
+      "resonance_angle": "国足情结",
+      "series_id": "guozu-chronicle",
+      "why_pick": "国足出线执念+规则争议，老球迷必吵",
+      "_category": "冲突舆情",
+      "_column_id": "laoliu-hot-take",
+      "_column_name": "老六辣评",
+      "_column_icon": "🔥",
+      "_writing_style": "脱口秀吐槽体",
+      "_style_detail": "像足球吐槽大会的单人版。开篇直接开火，用事实当子弹。可以有情绪但不能只有情绪——每句吐槽后面跟一句事实依据。节奏像脱口秀，有铺垫有爆点。结尾让人想截图转发。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末站队：'同意我的扣1，觉得我在瞎说的扣2，评论区见——别光扣数字，带理由来辩。'",
+      "_topic_domain": "足球热点辣评",
+      "_topic_guidance": "当天最热的一个足球话题，给出老六的犀利观点。可以怼人、可以拆台、可以力排众议。但要基于事实，怼得有道理。适合：某队的迷之操作、某球员的争议表现、某教练的神奇换人、某媒体的双标报道。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-1"
+    },
+    {
+      "title": "曼城打第四级别千万别大意，萨拉戈萨主场专咬豪门",
+      "content_type": "热点球评",
+      "_batch_name": "晚间",
+      "_is_prediction": true
+    }
+  ],
+  "data_sources": {},
+  "supply_layers": {
+    "total": 2,
+    "counts": {
+      "一级·确定性": 0,
+      "二级·突发": 2,
+      "三级·软性": 0
+    },
+    "ratios": {
+      "一级·确定性": 0.0,
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
+    },
+    "targets": {
+      "一级·确定性": 30.0,
+      "二级·突发": 50.0,
+      "三级·软性": 20.0
+    },
+    "deviations": {
+      "一级·确定性": -30.0,
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
+    },
+    "unclassified": 0
+  },
+  "degrade_events": [
+    {
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
+      "数量": 1
+    },
+    {
+      "环节": "互动引导兜底",
+      "原因": "缺 关注引导",
+      "处置": "保存侧模板兜底注入",
+      "数量": 1
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "2026-12-15-1-4d8c28",
+      "index": 1,
+      "title": "哈兰德转会巴萨？拉波尔塔这次表态竟然藏着算盘",
+      "reasons": [
+        "争议指控(命中：处罚)"
+      ]
+    }
+  ],
+  "type": "match_analysis",
+  "quota": {
+    "batch": "evening",
+    "max_articles": 2,
+    "uplifted": false,
+    "reason": null,
+    "requested_reason": null,
+    "normal_max": 2,
+    "uplift_max": 2,
+    "weekly_limit": 2,
+    "weekly_used": 0,
+    "detail": "常态 2 篇（该批次不加发）",
+    "source": "策略手册 第五章 / 完善计划 12.1"
+  },
+  "ranker_mode": "llm",
+  "batches_completed": [
+    "evening"
+  ],
+  "last_batch": "evening",
+  "last_updated": "2026-12-15 16:12:46"
+}
