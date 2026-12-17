@@ -119,6 +119,14 @@
       "articles": 3,
       "note": "",
       "recorded_at": "2026-12-03 04:14:48"
+    },
+    {
+      "date": "2026-12-17",
+      "batch": "morning",
+      "reason": "thursday_boost",
+      "articles": 3,
+      "note": "",
+      "recorded_at": "2026-12-17 06:56:29"
     }
   ]
 }
