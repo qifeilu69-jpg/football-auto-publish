@@ -4,10 +4,10 @@
     "prompt_tokens": 584,
     "completion_tokens": 1235,
     "total_tokens": 123819,
-    "fail_streak": 13,
+    "fail_streak": 15,
     "free_quota_pct": 87.8,
     "free_quota_expires_at": "2027-08-11 11:04:10",
-    "last_fail_at": "2026-12-17T14:49:07+08:00"
+    "last_fail_at": "2026-12-17T19:27:36+08:00"
   },
   "deepseek-v4-flash-202605": {
     "prompt_tokens": 172392,
@@ -21,19 +21,19 @@
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 21000,
-    "fail_streak": 41,
+    "fail_streak": 43,
     "free_quota_pct": 97.9,
     "free_quota_expires_at": "2027-08-27 13:40:03",
-    "last_fail_at": "2026-12-17T14:53:48+08:00"
+    "last_fail_at": "2026-12-17T19:30:49+08:00"
   },
   "glm-5.3": {
     "prompt_tokens": 335,
     "completion_tokens": 1728,
     "total_tokens": 36063,
-    "fail_streak": 38,
+    "fail_streak": 40,
     "free_quota_pct": 96.6,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-17T14:52:48+08:00"
+    "last_fail_at": "2026-12-17T19:30:14+08:00"
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
     "prompt_tokens": 577616,
@@ -55,28 +55,28 @@
     "prompt_tokens": 219729,
     "completion_tokens": 71182,
     "total_tokens": 431000,
-    "fail_streak": 36,
+    "fail_streak": 38,
     "free_quota_pct": 56.9,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-17T14:52:09+08:00"
+    "last_fail_at": "2026-12-17T19:29:53+08:00"
   },
   "kimi-k2.8-preview": {
     "prompt_tokens": 6481,
     "completion_tokens": 5734,
     "total_tokens": 523000,
-    "fail_streak": 33,
+    "fail_streak": 35,
     "free_quota_pct": 47.7,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-17T14:52:06+08:00"
+    "last_fail_at": "2026-12-17T19:29:50+08:00"
   },
   "hy4-preview": {
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 641000,
-    "fail_streak": 29,
+    "fail_streak": 31,
     "free_quota_pct": 35.9,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-17T14:51:06+08:00"
+    "last_fail_at": "2026-12-17T19:28:53+08:00"
   },
   "deepseek-v4-pro-0813": {
     "prompt_tokens": 521233,
@@ -90,37 +90,37 @@
     "prompt_tokens": 341,
     "completion_tokens": 1827,
     "total_tokens": 30168,
-    "fail_streak": 20,
+    "fail_streak": 22,
     "free_quota_pct": 97.2,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-17T14:49:32+08:00"
+    "last_fail_at": "2026-12-17T19:27:51+08:00"
   },
   "step-5-preview": {
     "prompt_tokens": 41128,
     "completion_tokens": 50053,
     "total_tokens": 376640,
-    "fail_streak": 7,
+    "fail_streak": 9,
     "free_quota_pct": 66.2,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-17T14:46:05+08:00"
+    "last_fail_at": "2026-12-17T19:25:14+08:00"
   },
   "mimo-v2.6-flash": {
     "prompt_tokens": 98363,
     "completion_tokens": 39560,
     "total_tokens": 455023,
-    "fail_streak": 10,
+    "fail_streak": 12,
     "free_quota_pct": 60.7,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-17T14:48:06+08:00"
+    "last_fail_at": "2026-12-17T19:26:50+08:00"
   },
   "mimo-v2.6-pro": {
     "prompt_tokens": 183083,
     "completion_tokens": 94919,
     "total_tokens": 626423,
-    "fail_streak": 0,
+    "fail_streak": 2,
     "free_quota_pct": 59.1,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-17T14:44:46+08:00"
+    "last_fail_at": "2026-12-17T19:24:17+08:00"
   },
   "deepseek-v4.1-flash": {
     "prompt_tokens": 500655,
@@ -134,28 +134,28 @@
     "prompt_tokens": 4384,
     "completion_tokens": 4689,
     "total_tokens": 9073,
-    "fail_streak": 9,
+    "fail_streak": 11,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-17T14:47:05+08:00"
+    "last_fail_at": "2026-12-17T19:25:50+08:00"
   },
   "kimi-k3.1-pro-highspeed": {
     "prompt_tokens": 9304,
     "completion_tokens": 8671,
     "total_tokens": 17975,
-    "fail_streak": 4,
+    "fail_streak": 6,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-17T14:45:32+08:00"
+    "last_fail_at": "2026-12-17T19:24:51+08:00"
   },
   "minimax-m3.1-flash": {
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0,
-    "fail_streak": 22,
+    "fail_streak": 24,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-17T14:50:05+08:00"
+    "last_fail_at": "2026-12-17T19:28:07+08:00"
   },
   "deepseek-v4.1-flash-1017": {
     "prompt_tokens": 557383,
