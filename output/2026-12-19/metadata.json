@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T10:31:23.844210",
-  "total_articles": 3,
+  "generated_at": "2026-12-19T15:49:12.834746",
+  "total_articles": 5,
   "articles": [
     {
       "index": 1,
@@ -103,28 +103,194 @@
       "is_recap": false,
       "supply_layer": "三级·软性",
       "interaction_bait_source": "template_fallback"
+    },
+    {
+      "index": 2,
+      "title": "没想到森保一执教8年，印象最深的对手竟是巴西小将维尼修斯",
+      "path": "/home/runner/work/_temp/output/2026-12-19/article-2-没想到森保一执教-80c298.md",
+      "slug": "没想到森保一执教-80c298",
+      "tags": [
+        "Moriyasu Jun",
+        "Vinicius",
+        "Dragan Stojkovic",
+        "Japan national team",
+        "Shandong Taishan",
+        "J-League",
+        "Fuji TV"
+      ],
+      "keywords": [
+        "Moriyasu Jun",
+        "Vinicius",
+        "Dragan Stojkovic",
+        "Japan national team",
+        "Shandong Taishan",
+        "J-League",
+        "Fuji TV"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "八卦趣事",
+      "topic_category": "未分类",
+      "column_id": "laoliu-hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 3,
+      "title": "阿森纳曼联硬碰硬，利物浦热刺谁先掉链子？",
+      "path": "/home/runner/work/_temp/output/2026-12-19/article-3-阿森纳曼联硬碰硬-facbbd.md",
+      "slug": "阿森纳曼联硬碰硬-facbbd",
+      "tags": [
+        "Arsenal vs Manchester United",
+        "Liverpool vs Tottenham",
+        "Roma vs Juventus",
+        "RB Leipzig vs Dortmund",
+        "Real Madrid",
+        "Barcelona",
+        "Atalanta vs Napoli",
+        "Premier League predictions"
+      ],
+      "keywords": [
+        "Arsenal vs Manchester United",
+        "Liverpool vs Tottenham",
+        "Roma vs Juventus",
+        "RB Leipzig vs Dortmund",
+        "Real Madrid",
+        "Barcelona",
+        "Atalanta vs Napoli",
+        "Premier League predictions"
+      ],
+      "images": [],
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "未分类",
+      "column_id": "hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": true,
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "interaction_bait_source": "template_fallback"
     }
   ],
   "topics": [
     {
-      "title": "梅西C罗霸榜二十年，盖德穆勒的七百三十五球真被超越了吗？",
-      "content_type": "榜单",
-      "_column_name": "战术榜单",
-      "_from_reservoir": true
+      "title": "里沙利松不回埃弗顿竟然投奔土超，这回要和萨拉赫当队友",
+      "angle": "英媒确认里沙利松转投特拉布宗、彻底告别埃弗顿，从英超中锋到土超联手萨拉赫，看这笔转会背后的薪资算盘与生涯拐点。",
+      "keywords": [
+        "Richarlison",
+        "Trabzonspor",
+        "Salah",
+        "Everton",
+        "Turkey transfer"
+      ],
+      "keywords_cn": [
+        "里沙利松",
+        "特拉布宗",
+        "萨拉赫",
+        "埃弗顿",
+        "土超"
+      ],
+      "content_type": "转会资讯",
+      "score": 86,
+      "controversy_level": "medium",
+      "target_emotion": "好奇",
+      "resonance_angle": "无",
+      "series_id": "无",
+      "why_pick": "英超熟人转投土超，反差足有话题",
+      "_category": "转会官宣",
+      "_column_id": "world-cup-daily",
+      "_column_name": "世界杯日报",
+      "_column_icon": "📰",
+      "_writing_style": "快讯集锦体",
+      "_style_detail": "像在看赛后集锦的文字版。按比赛分块，每块2-3句话+一个记忆点。快节奏有信息量有观点。开头一句话总结今天世界杯的主旋律。非世界杯期间可改为当日俱乐部比赛集锦。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末预测明天比赛：'明天XX对XX，你觉得谁能赢？评论区下注，我先来——...'",
+      "_topic_domain": "世界杯日报",
+      "_topic_guidance": "当天世界杯比赛的高光时刻、冷门结果、名场面汇总。像赛后集锦的文字版，给下班没看球的读者补课。覆盖当天世界杯关键节点，每场2-3句话抓重点，开头一句话总结今天的'主旋律'。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-0"
+    },
+    {
+      "title": "森保一球员时代最怕的对手，没想到竟是在中国执教的他",
+      "angle": "森保一亲口点名两代对手：当教练被维尼修斯打服，当球员被斯托伊科维奇打服——后者的富力岁月正是老球迷的青春，借名帅之口给中国足球正名一次。",
+      "keywords": [
+        "Moriyasu",
+        "Stojkovic",
+        "Vinicius",
+        "Guangzhou R&F",
+        "Japan coach"
+      ],
+      "keywords_cn": [
+        "森保一",
+        "斯托伊科维奇",
+        "维尼修斯",
+        "广州富力"
+      ],
+      "content_type": "八卦趣事",
+      "score": 90,
+      "controversy_level": "medium",
+      "target_emotion": "怀旧",
+      "resonance_angle": "名帅名宿沉浮",
+      "series_id": "old-fan-night",
+      "why_pick": "斯托伊科维奇富力岁月戳中老球迷记忆",
+      "_category": "中国足球",
+      "_column_id": "laoliu-hot-take",
+      "_column_name": "老六辣评",
+      "_column_icon": "🔥",
+      "_writing_style": "脱口秀吐槽体",
+      "_style_detail": "像足球吐槽大会的单人版。开篇直接开火，用事实当子弹。可以有情绪但不能只有情绪——每句吐槽后面跟一句事实依据。节奏像脱口秀，有铺垫有爆点。结尾让人想截图转发。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末站队：'同意我的扣1，觉得我在瞎说的扣2，评论区见——别光扣数字，带理由来辩。'",
+      "_topic_domain": "足球热点辣评",
+      "_topic_guidance": "当天最热的一个足球话题，给出老六的犀利观点。可以怼人、可以拆台、可以力排众议。但要基于事实，怼得有道理。适合：某队的迷之操作、某球员的争议表现、某教练的神奇换人、某媒体的双标报道。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-1"
+    },
+    {
+      "title": "阿森纳曼联硬碰硬，利物浦热刺谁先掉链子？",
+      "content_type": "热点球评",
+      "_batch_name": "晚间",
+      "_is_prediction": true
     }
   ],
   "data_sources": {},
   "supply_layers": {
-    "total": 1,
+    "total": 2,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 0,
-      "三级·软性": 1
+      "二级·突发": 2,
+      "三级·软性": 0
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 0.0,
-      "三级·软性": 100.0
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -133,8 +299,8 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": -50.0,
-      "三级·软性": 80.0
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
     },
     "unclassified": 0
   },
@@ -152,25 +318,36 @@
       "数量": 1
     }
   ],
+  "pending_review": [
+    {
+      "id": "2026-12-19-1-2d215e",
+      "index": 1,
+      "title": "没想到埃弗顿报价旧将，152场53球能说服热刺吗",
+      "reasons": [
+        "合同金额(命中：报价、合同；含金额量词)"
+      ]
+    }
+  ],
   "type": "match_analysis",
   "quota": {
-    "batch": "noon",
+    "batch": "evening",
     "max_articles": 2,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
     "normal_max": 2,
-    "uplift_max": 3,
+    "uplift_max": 2,
     "weekly_limit": 2,
     "weekly_used": 2,
-    "detail": "常态 2 篇",
+    "detail": "常态 2 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1"
   },
   "ranker_mode": "rule",
   "batches_completed": [
+    "evening",
     "morning",
     "noon"
   ],
-  "last_batch": "noon",
-  "last_updated": "2026-12-19 18:31:23"
+  "last_batch": "evening",
+  "last_updated": "2026-12-19 23:49:12"
 }
