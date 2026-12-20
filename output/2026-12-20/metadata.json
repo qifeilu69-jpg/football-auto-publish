@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:45:32.028139",
+  "total_articles": 0,
+  "articles": [],
+  "topics": [
+    {
+      "title": "莱切 1-5 国际米兰，6球对攻大战",
+      "content_type": "紧急球评-进球大战"
+    }
+  ],
+  "data_sources": {},
+  "supply_layers": {
+    "total": 1,
+    "counts": {
+      "一级·确定性": 0,
+      "二级·突发": 0,
+      "三级·软性": 0
+    },
+    "ratios": {
+      "一级·确定性": 0.0,
+      "二级·突发": 0.0,
+      "三级·软性": 0.0
+    },
+    "targets": {
+      "一级·确定性": 30.0,
+      "二级·突发": 50.0,
+      "三级·软性": 20.0
+    },
+    "deviations": {
+      "一级·确定性": -30.0,
+      "二级·突发": -50.0,
+      "三级·软性": -20.0
+    },
+    "unclassified": 1
+  },
+  "degrade_events": [
+    {
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
+      "数量": 1
+    },
+    {
+      "环节": "软性补位跳过",
+      "原因": "晨读批禁用软性补位（P0-2：晨读吃隔夜赛果+硬新闻）",
+      "处置": "本批篇数不足，按实际成稿发布（不拿软性顶替）",
+      "数量": 1
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "2026-12-20-1-552942",
+      "index": 1,
+      "title": "没想到米兰7轮不败竟然被科莫逼平，普利西奇进球也白搭",
+      "reasons": [
+        "伤病(命中：重伤)"
+      ]
+    }
+  ],
+  "type": "match_analysis",
+  "quota": {
+    "batch": "morning",
+    "max_articles": 2,
+    "uplifted": false,
+    "reason": null,
+    "requested_reason": null,
+    "normal_max": 2,
+    "uplift_max": 3,
+    "weekly_limit": 2,
+    "weekly_used": 2,
+    "detail": "常态 2 篇",
+    "source": "策略手册 第五章 / 完善计划 12.1"
+  },
+  "ranker_mode": "rule",
+  "batches_completed": [
+    "morning"
+  ],
+  "last_batch": "morning",
+  "last_updated": "2026-12-20 13:45:32"
+}
