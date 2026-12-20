@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 18:34",
+  "generated_at": "2026-12-21 00:02",
   "ok": true,
   "checks": [
     {
@@ -84,7 +84,7 @@
       "advisory": true,
       "summary": {
         "total": 17,
-        "this_week": 2,
+        "this_week": 0,
         "weekly_limit": 2,
         "within_limit": true,
         "by_reason": {
@@ -93,7 +93,7 @@
         "incomplete": []
       },
       "detail": [
-        "累计 17 条加发，本周 2/2",
+        "累计 17 条加发，本周 0/2",
         "按原因：{'thursday_boost': 17}",
         "留痕字段完整 ✅"
       ]

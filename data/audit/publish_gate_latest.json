@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20 18:34",
-  "ok": true,
+  "generated_at": "2026-12-21 00:02",
+  "ok": false,
   "checks": [
     {
       "item": "成稿标题零硬违规（近14天）",
       "ok": true,
       "skipped": false,
-      "total": 26,
+      "total": 25,
       "violations": [],
       "r11": 0,
       "detail": [
-        "近 14 天成稿标题 26 条，硬违规（0 分）0 条",
+        "近 14 天成稿标题 25 条，硬违规（0 分）0 条",
         "零硬违规 ✅",
         ""
       ]
@@ -20,9 +20,9 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 26,
-      "passed": 25,
-      "rate": 0.9615,
+      "total": 25,
+      "passed": 24,
+      "rate": 0.96,
       "fails": [
         {
           "date": "2026-12-19",
@@ -35,7 +35,7 @@
         }
       ],
       "detail": [
-        "近 14 天成稿 26 条，合规（≥60 分）25 条，通过率 96.2%（目标≥90%）",
+        "近 14 天成稿 25 条，合规（≥60 分）24 条，通过率 96.0%（目标≥90%）",
         "达标 ✅",
         "未达标样例：[{'date': '2026-12-19', 'title': '张雪张口就是1000万，董路为何没对骂只把旧账翻出来', 'score': 57, 'reasons': ['缺疑问钩子(建议以？/吗收尾)', '缺具体对阵/球队/人物']}]"
       ]
@@ -77,10 +77,18 @@
     },
     {
       "item": "一致性校验拦截率可统计",
-      "ok": true,
-      "skipped": true,
+      "ok": false,
+      "skipped": false,
+      "events": 1,
+      "blocking_checks": 0,
+      "rejects": 0,
+      "warn_only": 1,
+      "reject_rate": null,
+      "reject_rate_display": "未接入",
+      "has_records": true,
       "detail": [
-        "consistency_stats 台账暂无运行记录，机制就绪，本项跳过"
+        "硬校验 0 次，打回 0 次，拦截率 未接入；warn-only 1 次",
+        "❌ 有事件但无 blocking 记录，拦截率不可算"
       ]
     },
     {
@@ -118,6 +126,7 @@
       "over_limit_runs": 0,
       "over_limit": [],
       "missing_days": [
+        "2026-12-21",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
@@ -129,8 +138,7 @@
         "2026-12-11",
         "2026-12-10",
         "2026-12-09",
-        "2026-12-08",
-        "2026-12-07"
+        "2026-12-08"
       ],
       "violation_records": [],
       "detail": [
@@ -145,9 +153,9 @@
       "advisory": true,
       "skipped": false,
       "hits": [],
-      "total": 26,
+      "total": 25,
       "detail": [
-        "近 14 天成稿 26 条，命中赛果播报式 0 条 ✅"
+        "近 14 天成稿 25 条，命中赛果播报式 0 条 ✅"
       ]
     },
     {
@@ -171,5 +179,7 @@
       ]
     }
   ],
-  "hard_failed": []
+  "hard_failed": [
+    "一致性校验拦截率可统计"
+  ]
 }
