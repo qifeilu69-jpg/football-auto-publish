@@ -1,25 +1,217 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:45:32.028139",
-  "total_articles": 0,
-  "articles": [],
+  "generated_at": "2026-12-20T16:02:09.124737",
+  "total_articles": 3,
+  "articles": [
+    {
+      "index": 1,
+      "title": "没想到巴萨这段加盟话题，竟把49场和巴尔韦德摆一起？",
+      "path": "/home/runner/work/_temp/output/2026-12-20/article-1-没想到巴萨这段加-f15eb3.md",
+      "slug": "没想到巴萨这段加-f15eb3",
+      "tags": [
+        "Barcelona",
+        "Valverde",
+        "transfer gossip",
+        "football numbers"
+      ],
+      "keywords": [
+        "Barcelona",
+        "Valverde",
+        "transfer gossip",
+        "football numbers"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "八卦趣事",
+      "topic_category": "转会官宣",
+      "column_id": "world-cup-daily",
+      "column_name": "世界杯日报",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 2,
+      "title": "没想到奥索里奥两轮造4球，水晶宫3000万买断值吗",
+      "path": "/home/runner/work/_temp/output/2026-12-20/article-2-没想到奥索里奥两-ecd06b.md",
+      "slug": "没想到奥索里奥两-ecd06b",
+      "tags": [
+        "Crystal Palace",
+        "Premier League",
+        "Manchester United",
+        "winter transfer",
+        "buyout fee"
+      ],
+      "keywords": [
+        "Crystal Palace",
+        "Premier League",
+        "Manchester United",
+        "winter transfer",
+        "buyout fee"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "转会资讯",
+      "topic_category": "转会官宣",
+      "column_id": "laoliu-hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
+    },
+    {
+      "index": 3,
+      "title": "阿森纳主场吞曼联？今夜英超意甲六场硬仗全拆解",
+      "path": "/home/runner/work/_temp/output/2026-12-20/article-3-阿森纳主场吞曼联-6f9854.md",
+      "slug": "阿森纳主场吞曼联-6f9854",
+      "tags": [
+        "Arsenal vs Manchester United",
+        "Premier League predictions",
+        "Serie A preview",
+        "La Liga analysis",
+        "match predictions"
+      ],
+      "keywords": [
+        "Arsenal vs Manchester United",
+        "Premier League predictions",
+        "Serie A preview",
+        "La Liga analysis",
+        "match predictions"
+      ],
+      "images": [],
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "未分类",
+      "column_id": "hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": true,
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "interaction_bait_source": "template_fallback"
+    }
+  ],
   "topics": [
     {
-      "title": "莱切 1-5 国际米兰，6球对攻大战",
-      "content_type": "紧急球评-进球大战"
+      "title": "原来保利尼奥加盟巴萨前，恒大主席当面说了句啥？",
+      "angle": "金元时代中超往事复盘：4000万违约金背后是许家印当面放话，聊聊那个不讲情面却讲规矩的年代，老球迷的中超青春记忆",
+      "keywords": [
+        "Paulinho",
+        "Barcelona",
+        "Evergrande",
+        "transfer fee",
+        "CSL"
+      ],
+      "keywords_cn": [
+        "保利尼奥",
+        "巴萨",
+        "恒大",
+        "解约金",
+        "中超金元时代"
+      ],
+      "content_type": "八卦趣事",
+      "score": 95,
+      "controversy_level": "medium",
+      "target_emotion": "怀旧",
+      "resonance_angle": "老球迷身份认同",
+      "series_id": "old-fan-night",
+      "why_pick": "中超巴萨跨界往事，直戳金元时代老球迷回忆",
+      "_category": "转会官宣",
+      "_column_id": "world-cup-daily",
+      "_column_name": "世界杯日报",
+      "_column_icon": "📰",
+      "_writing_style": "快讯集锦体",
+      "_style_detail": "像在看赛后集锦的文字版。按比赛分块，每块2-3句话+一个记忆点。快节奏有信息量有观点。开头一句话总结今天世界杯的主旋律。非世界杯期间可改为当日俱乐部比赛集锦。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末预测明天比赛：'明天XX对XX，你觉得谁能赢？评论区下注，我先来——...'",
+      "_topic_domain": "世界杯日报",
+      "_topic_guidance": "当天世界杯比赛的高光时刻、冷门结果、名场面汇总。像赛后集锦的文字版，给下班没看球的读者补课。覆盖当天世界杯关键节点，每场2-3句话抓重点，开头一句话总结今天的'主旋律'。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-0"
+    },
+    {
+      "title": "没想到奥索里奥2轮造4球，水晶宫这3000万是不是买值了",
+      "angle": "转会复盘式切入：从中日德兰3000万登陆英超，两轮就造4球打脸质疑者，聊聊冷门联赛跳板英超的这笔账怎么算",
+      "keywords": [
+        "Orsorio",
+        "Crystal Palace",
+        "Midtjylland",
+        "goals",
+        "transfer"
+      ],
+      "keywords_cn": [
+        "奥索里奥",
+        "水晶宫",
+        "中日德兰",
+        "转会",
+        "英超"
+      ],
+      "content_type": "转会资讯",
+      "score": 88,
+      "controversy_level": "medium",
+      "target_emotion": "好奇",
+      "resonance_angle": "国足情结",
+      "series_id": "无",
+      "why_pick": "留洋跳板话题+即时数据，时效强有讨论度",
+      "_category": "转会官宣",
+      "_column_id": "laoliu-hot-take",
+      "_column_name": "老六辣评",
+      "_column_icon": "🔥",
+      "_writing_style": "脱口秀吐槽体",
+      "_style_detail": "像足球吐槽大会的单人版。开篇直接开火，用事实当子弹。可以有情绪但不能只有情绪——每句吐槽后面跟一句事实依据。节奏像脱口秀，有铺垫有爆点。结尾让人想截图转发。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末站队：'同意我的扣1，觉得我在瞎说的扣2，评论区见——别光扣数字，带理由来辩。'",
+      "_topic_domain": "足球热点辣评",
+      "_topic_guidance": "当天最热的一个足球话题，给出老六的犀利观点。可以怼人、可以拆台、可以力排众议。但要基于事实，怼得有道理。适合：某队的迷之操作、某球员的争议表现、某教练的神奇换人、某媒体的双标报道。",
+      "_data_source_hint": "gzh_only",
+      "_batch_name": "晚间",
+      "_batch_time": "18:00",
+      "_reader_scenario": "下班通勤/晚饭后刷手机，需要爽感和谈资",
+      "_overall_tone": "有观点、有情绪、适合截图转发和评论区站队",
+      "_rank_id": "topic-1"
+    },
+    {
+      "title": "阿森纳主场吞曼联？今夜英超意甲六场硬仗全拆解",
+      "content_type": "热点球评",
+      "_batch_name": "晚间",
+      "_is_prediction": true
     }
   ],
   "data_sources": {},
   "supply_layers": {
-    "total": 1,
+    "total": 2,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 0,
+      "二级·突发": 2,
       "三级·软性": 0
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 0.0,
+      "二级·突发": 100.0,
       "三级·软性": 0.0
     },
     "targets": {
@@ -29,10 +221,10 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": -50.0,
+      "二级·突发": 50.0,
       "三级·软性": -20.0
     },
-    "unclassified": 1
+    "unclassified": 0
   },
   "degrade_events": [
     {
@@ -42,41 +234,32 @@
       "数量": 1
     },
     {
-      "环节": "软性补位跳过",
-      "原因": "晨读批禁用软性补位（P0-2：晨读吃隔夜赛果+硬新闻）",
-      "处置": "本批篇数不足，按实际成稿发布（不拿软性顶替）",
+      "环节": "互动引导兜底",
+      "原因": "缺 关注引导",
+      "处置": "保存侧模板兜底注入",
       "数量": 1
-    }
-  ],
-  "pending_review": [
-    {
-      "id": "2026-12-20-1-552942",
-      "index": 1,
-      "title": "没想到米兰7轮不败竟然被科莫逼平，普利西奇进球也白搭",
-      "reasons": [
-        "伤病(命中：重伤)"
-      ]
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
+    "batch": "evening",
     "max_articles": 2,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
     "normal_max": 2,
-    "uplift_max": 3,
+    "uplift_max": 2,
     "weekly_limit": 2,
     "weekly_used": 2,
-    "detail": "常态 2 篇",
+    "detail": "常态 2 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1"
   },
   "ranker_mode": "rule",
   "batches_completed": [
+    "evening",
     "morning",
     "noon"
   ],
-  "last_batch": "noon",
-  "last_updated": "2026-12-20 18:34:46"
+  "last_batch": "evening",
+  "last_updated": "2026-12-21 00:02:09"
 }
