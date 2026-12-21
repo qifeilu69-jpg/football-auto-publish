@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21 00:02",
-  "ok": false,
+  "generated_at": "2026-12-21 20:31",
+  "ok": true,
   "checks": [
     {
       "item": "成稿标题零硬违规（近14天）",
       "ok": true,
       "skipped": false,
-      "total": 25,
+      "total": 28,
       "violations": [],
       "r11": 0,
       "detail": [
-        "近 14 天成稿标题 25 条，硬违规（0 分）0 条",
+        "近 14 天成稿标题 28 条，硬违规（0 分）0 条",
         "零硬违规 ✅",
         ""
       ]
@@ -20,9 +20,9 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 25,
-      "passed": 24,
-      "rate": 0.96,
+      "total": 28,
+      "passed": 27,
+      "rate": 0.9643,
       "fails": [
         {
           "date": "2026-12-19",
@@ -35,7 +35,7 @@
         }
       ],
       "detail": [
-        "近 14 天成稿 25 条，合规（≥60 分）24 条，通过率 96.0%（目标≥90%）",
+        "近 14 天成稿 28 条，合规（≥60 分）27 条，通过率 96.4%（目标≥90%）",
         "达标 ✅",
         "未达标样例：[{'date': '2026-12-19', 'title': '张雪张口就是1000万，董路为何没对骂只把旧账翻出来', 'score': 57, 'reasons': ['缺疑问钩子(建议以？/吗收尾)', '缺具体对阵/球队/人物']}]"
       ]
@@ -67,28 +67,20 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 1030,
-      "with_src": 201,
-      "rate": 0.1951,
+      "total": 1033,
+      "with_src": 203,
+      "rate": 0.1965,
       "detail": [
-        "成稿 1030 条，带来源 201 条，覆盖率 19.5%（目标 100%）",
+        "成稿 1033 条，带来源 203 条，覆盖率 19.7%（目标 100%）",
         "⚠️ 未达标（存量缺口，告警不阻断；口径与 audit_isolation D 一致）"
       ]
     },
     {
       "item": "一致性校验拦截率可统计",
-      "ok": false,
-      "skipped": false,
-      "events": 1,
-      "blocking_checks": 0,
-      "rejects": 0,
-      "warn_only": 1,
-      "reject_rate": null,
-      "reject_rate_display": "未接入",
-      "has_records": true,
+      "ok": true,
+      "skipped": true,
       "detail": [
-        "硬校验 0 次，打回 0 次，拦截率 未接入；warn-only 1 次",
-        "❌ 有事件但无 blocking 记录，拦截率不可算"
+        "consistency_stats 台账暂无运行记录，机制就绪，本项跳过"
       ]
     },
     {
@@ -118,15 +110,15 @@
       "runs": 5,
       "days_covered": 1,
       "dates": [
-        "2026-12-20"
+        "2026-12-21"
       ],
-      "checked": 27,
+      "checked": 39,
       "dropped": 0,
       "unknown": 0,
       "over_limit_runs": 0,
       "over_limit": [],
       "missing_days": [
-        "2026-12-21",
+        "2026-12-20",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
@@ -153,9 +145,9 @@
       "advisory": true,
       "skipped": false,
       "hits": [],
-      "total": 25,
+      "total": 28,
       "detail": [
-        "近 14 天成稿 25 条，命中赛果播报式 0 条 ✅"
+        "近 14 天成稿 28 条，命中赛果播报式 0 条 ✅"
       ]
     },
     {
@@ -179,7 +171,5 @@
       ]
     }
   ],
-  "hard_failed": [
-    "一致性校验拦截率可统计"
-  ]
+  "hard_failed": []
 }
