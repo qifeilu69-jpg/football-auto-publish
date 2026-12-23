@@ -4,10 +4,10 @@
     "prompt_tokens": 584,
     "completion_tokens": 1235,
     "total_tokens": 123819,
-    "fail_streak": 33,
+    "fail_streak": 34,
     "free_quota_pct": 87.8,
     "free_quota_expires_at": "2027-08-11 11:04:10",
-    "last_fail_at": "2026-12-22T20:10:11+08:00"
+    "last_fail_at": "2026-12-23T14:28:22+08:00"
   },
   "deepseek-v4-flash-202605": {
     "prompt_tokens": 172392,
@@ -21,19 +21,19 @@
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 21000,
-    "fail_streak": 61,
+    "fail_streak": 62,
     "free_quota_pct": 97.9,
     "free_quota_expires_at": "2027-08-27 13:40:03",
-    "last_fail_at": "2026-12-22T20:13:07+08:00"
+    "last_fail_at": "2026-12-23T14:31:43+08:00"
   },
   "glm-5.3": {
     "prompt_tokens": 335,
     "completion_tokens": 1728,
     "total_tokens": 36063,
-    "fail_streak": 58,
+    "fail_streak": 59,
     "free_quota_pct": 96.6,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-22T20:12:35+08:00"
+    "last_fail_at": "2026-12-23T14:31:11+08:00"
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
     "prompt_tokens": 577616,
@@ -55,19 +55,19 @@
     "prompt_tokens": 219729,
     "completion_tokens": 71182,
     "total_tokens": 431000,
-    "fail_streak": 56,
+    "fail_streak": 57,
     "free_quota_pct": 56.9,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-22T20:11:34+08:00"
+    "last_fail_at": "2026-12-23T14:30:11+08:00"
   },
   "kimi-k2.8-preview": {
     "prompt_tokens": 6481,
     "completion_tokens": 5734,
     "total_tokens": 523000,
-    "fail_streak": 53,
+    "fail_streak": 54,
     "free_quota_pct": 47.7,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-22T20:11:32+08:00"
+    "last_fail_at": "2026-12-23T14:30:09+08:00"
   },
   "hy4-preview": {
     "prompt_tokens": 0,
@@ -90,28 +90,28 @@
     "prompt_tokens": 341,
     "completion_tokens": 1827,
     "total_tokens": 30168,
-    "fail_streak": 40,
+    "fail_streak": 41,
     "free_quota_pct": 97.2,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-22T20:10:25+08:00"
+    "last_fail_at": "2026-12-23T14:28:47+08:00"
   },
   "step-5-preview": {
     "prompt_tokens": 41465,
     "completion_tokens": 52836,
     "total_tokens": 379760,
-    "fail_streak": 5,
+    "fail_streak": 7,
     "free_quota_pct": 66.2,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-22T20:07:35+08:00"
+    "last_fail_at": "2026-12-23T14:33:14+08:00"
   },
   "mimo-v2.6-flash": {
-    "prompt_tokens": 133991,
-    "completion_tokens": 50978,
-    "total_tokens": 502069,
-    "fail_streak": 6,
+    "prompt_tokens": 141726,
+    "completion_tokens": 54544,
+    "total_tokens": 513370,
+    "fail_streak": 1,
     "free_quota_pct": 60.7,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-22T20:08:36+08:00"
+    "last_fail_at": "2026-12-23T14:38:13+08:00"
   },
   "mimo-v2.6-pro": {
     "prompt_tokens": 224826,
@@ -134,28 +134,28 @@
     "prompt_tokens": 4384,
     "completion_tokens": 4689,
     "total_tokens": 9073,
-    "fail_streak": 30,
+    "fail_streak": 31,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-22T20:09:26+08:00"
+    "last_fail_at": "2026-12-23T14:27:22+08:00"
   },
   "kimi-k3.1-pro-highspeed": {
-    "prompt_tokens": 28515,
-    "completion_tokens": 29848,
-    "total_tokens": 58363,
-    "fail_streak": 4,
+    "prompt_tokens": 37557,
+    "completion_tokens": 39016,
+    "total_tokens": 76573,
+    "fail_streak": 0,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-22T20:07:19+08:00"
+    "last_fail_at": "2026-12-23T14:37:00+08:00"
   },
   "minimax-m3.1-flash": {
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "total_tokens": 0,
-    "fail_streak": 42,
+    "fail_streak": 43,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-22T20:10:45+08:00"
+    "last_fail_at": "2026-12-23T14:29:47+08:00"
   },
   "deepseek-v4.1-flash-1017": {
     "prompt_tokens": 557383,
