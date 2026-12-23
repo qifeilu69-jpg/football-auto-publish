@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T06:38:55.128961",
-  "total_articles": 2,
+  "generated_at": "2026-12-23T11:56:01.843941",
+  "total_articles": 3,
   "articles": [
     {
       "index": 1,
@@ -72,104 +72,132 @@
       "is_prediction": false,
       "is_recap": false,
       "supply_layer": "二级·突发"
+    },
+    {
+      "index": 1,
+      "title": "领先12分成都蓉城竟然丢冠，FMD模型99.9%预测成笑话",
+      "path": "/home/runner/work/_temp/output/2026-12-23/article-1-领先12分成都蓉-9a196e.md",
+      "slug": "领先12分成都蓉-9a196e",
+      "tags": [
+        "Chengdu Rongcheng",
+        "Dalian Yingbo",
+        "FMD model",
+        "CSL title race",
+        "football upset"
+      ],
+      "keywords": [
+        "Chengdu Rongcheng",
+        "Dalian Yingbo",
+        "FMD model",
+        "CSL title race",
+        "football upset"
+      ],
+      "images": [],
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "中国足球",
+      "column_id": "wu-jian-kuai-xun",
+      "column_name": "午间快讯",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "is_recap": false,
+      "supply_layer": "二级·突发"
     }
   ],
   "topics": [
     {
-      "title": "没想到国足36强赛抽签时间定了，5月11日这次能避开死亡之组吗",
-      "angle": "抽签日期官宣是国足当下最大悬念，从历史抽签的坑讲到这次的分档前景，替老球迷把焦虑和期待一次说透",
+      "title": "99.9%的夺冠概率照样丢冠，成都蓉城竟被外媒记成年度最疯反转",
+      "angle": "中超争冠最大崩盘复盘，蓉城把到手的冠军踢飞，外媒都看不下去了——这不是实力问题，是心态和管理的双重溃败",
       "keywords": [
-        "China national team",
-        "World Cup qualifiers",
-        "draw",
-        "FIFA"
+        "Chengdu Rongcheng",
+        "Chinese Super League title collapse",
+        "99.9% win probability"
       ],
       "keywords_cn": [
-        "国足",
-        "世预赛",
-        "抽签",
-        "36强赛"
+        "成都蓉城",
+        "中超丢冠",
+        "最疯狂反转"
       ],
       "content_type": "热点球评",
-      "score": 80,
-      "controversy_level": "low",
-      "target_emotion": "好奇",
-      "resonance_angle": "国足情结",
-      "series_id": "guozu-chronicle",
-      "why_pick": "国足抽签直戳老球迷集体情绪，时效新",
-      "_category": "转会官宣",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
+      "score": 92,
+      "controversy_level": "high",
+      "target_emotion": "震惊",
+      "resonance_angle": "老球迷身份认同",
+      "series_id": "无",
+      "why_pick": "中超争冠崩盘+外媒背书，本土话题争议拉满",
+      "_category": "冲突舆情",
+      "_column_id": "wu-jian-kuai-xun",
+      "_column_name": "午间快讯",
+      "_column_icon": "⚡",
       "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
+      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
       "_word_count_range": [
         300,
         500
       ],
       "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末放一个关于文中某条消息的预测性投票（比如'你觉得XX这笔转会能成吗？'），选项A/B，自己先给判断。",
+      "_interaction_guidance": "文末放一个投票：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
       "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
+      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
       "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
       "_rank_id": "topic-0"
     },
     {
-      "title": "切尔西0-2维拉后，齐尔克泽8场0球身价下跌，冬窗还能卖出去吗",
-      "angle": "波帅上任8场0球、4250万引进的账面亏损摆在这，结合维拉一役的输球，冷酷复盘这笔买卖为何砸手里，冬窗套现还有没有戏",
+      "title": "阿根廷又来中国行，没想到没了梅西，这门票和流量该怎么卖",
+      "angle": "阿根廷队再度来华但梅西缺席，商业赛的尴尬全暴露——没有梅西的阿根廷，还是中国球迷心里那支冠军之师吗",
       "keywords": [
-        "Tsilkze",
-        "Chelsea",
-        "Aston Villa",
-        "transfer",
-        "winter window"
+        "Argentina China tour",
+        "Messi absence",
+        "friendly match China"
       ],
       "keywords_cn": [
-        "齐尔克泽",
-        "切尔西",
-        "阿斯顿维拉",
-        "冬窗",
-        "身价下跌"
+        "阿根廷中国行",
+        "梅西缺席",
+        "商业赛引流"
       ],
-      "content_type": "热点球评",
+      "content_type": "八卦趣事",
       "score": 85,
       "controversy_level": "medium",
-      "target_emotion": "好奇",
-      "resonance_angle": "无",
+      "target_emotion": "怀旧",
+      "resonance_angle": "世界杯经典时刻",
       "series_id": "无",
-      "why_pick": "8场0球+身价下跌数据硬，输球夜复盘有争议点",
-      "_category": "战报比分",
-      "_column_id": "hua-ti-lei-tai",
-      "_column_name": "话题擂台",
-      "_column_icon": "🥊",
-      "_writing_style": "烧烤摊辩论体",
-      "_style_detail": "先摆出争议话题（一句话定调）→ 正方观点（2-3个论据）→ 反方观点（2-3个论据）→ 老六站队（亮明态度+核心论据）→ 邀请读者站队。语气像烧烤摊上和朋友抬杠，可以激动但不说脏话。必须给双方都有说话的机会，但最后必须有你自己的态度。",
+      "why_pick": "梅西缺位戳老球迷世界杯记忆，话题自带讨论度",
+      "_category": "未分类",
+      "_column_id": "re-dian-su-ping",
+      "_column_name": "热点速评",
+      "_column_icon": "🔥",
+      "_writing_style": "赛后快刀体",
+      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
       "_word_count_range": [
         400,
         600
       ],
       "_interaction_type": "side_taking_vote",
-      "_interaction_guidance": "文末明确说'评论区站队——支持XX的扣1，反对的扣2，我先来：我站[1/2]，因为...'",
-      "_topic_domain": "足球争议话题",
-      "_topic_guidance": "一个有争议的足球话题，列出正反两方观点，最后给出老六的站队并说明理由。话题要能让读者看完后立刻想去评论区表态。适合的话题：'XX该不该下课''XX转会到底值不值''VAR到底该不该废除'等。",
-      "_data_source_hint": "gzh_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
+      "_interaction_guidance": "文末说：'觉得我说得对的扣1，觉得我太极端的扣2，我先来：我扣1，因为...'",
+      "_topic_domain": "足球热点评论",
+      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
+      "_data_source_hint": "match_preferred",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
       "_rank_id": "topic-1"
     }
   ],
   "data_sources": {},
   "supply_layers": {
-    "total": 2,
+    "total": 1,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 2,
+      "二级·突发": 1,
       "三级·软性": 0
     },
     "ratios": {
@@ -199,7 +227,7 @@
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
+    "batch": "noon",
     "max_articles": 2,
     "uplifted": false,
     "reason": null,
@@ -211,10 +239,11 @@
     "detail": "常态 2 篇",
     "source": "策略手册 第五章 / 完善计划 12.1"
   },
-  "ranker_mode": "rule",
+  "ranker_mode": "llm",
   "batches_completed": [
-    "morning"
+    "morning",
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-23 14:38:55"
+  "last_batch": "noon",
+  "last_updated": "2026-12-23 19:56:01"
 }
