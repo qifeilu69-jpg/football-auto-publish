@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 14:49",
+  "generated_at": "2026-12-24 20:05",
   "ok": true,
   "checks": [
     {
@@ -83,18 +83,18 @@
       "ok": true,
       "advisory": true,
       "summary": {
-        "total": 18,
-        "this_week": 1,
+        "total": 19,
+        "this_week": 2,
         "weekly_limit": 2,
         "within_limit": true,
         "by_reason": {
-          "thursday_boost": 18
+          "thursday_boost": 19
         },
         "incomplete": []
       },
       "detail": [
-        "累计 18 条加发，本周 1/2",
-        "按原因：{'thursday_boost': 18}",
+        "累计 19 条加发，本周 2/2",
+        "按原因：{'thursday_boost': 19}",
         "留痕字段完整 ✅"
       ]
     },
