@@ -211,8 +211,9 @@
   },
   "ranker_mode": "rule",
   "batches_completed": [
-    "morning"
+    "morning",
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-25 15:06:06"
+  "last_batch": "noon",
+  "last_updated": "2026-12-25 19:56:55"
 }
