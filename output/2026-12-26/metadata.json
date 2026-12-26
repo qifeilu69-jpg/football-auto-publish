@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:31:18.195074",
+  "total_articles": 0,
+  "articles": [],
+  "topics": [
+    {
+      "title": "张玉宁续约国安至少三年，为什么说这是双向奔赴最好的结局？",
+      "angle": "一人一城在中超越来越稀罕，张玉宁选择终老国安是双赢——国安要稳定锋线，他要归属感，这年头不走的才是真感情",
+      "keywords": [
+        "Zhang Yuning",
+        "Beijing Guoan",
+        "contract renewal"
+      ],
+      "keywords_cn": [
+        "张玉宁",
+        "北京国安",
+        "续约"
+      ],
+      "content_type": "转会资讯",
+      "score": 92,
+      "controversy_level": "medium",
+      "target_emotion": "感动",
+      "resonance_angle": "老球迷身份认同",
+      "series_id": "old-fan-night",
+      "why_pick": "一人一城终老故事，戳中老球迷情怀",
+      "_category": "转会官宣",
+      "_column_id": "wu-jian-kuai-xun",
+      "_column_name": "午间快讯",
+      "_column_icon": "⚡",
+      "_writing_style": "群聊播报体",
+      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
+      "_word_count_range": [
+        300,
+        500
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末放一个投票：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
+      "_topic_domain": "足球快讯",
+      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
+      "_data_source_hint": "match_preferred",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_rank_id": "topic-0"
+    },
+    {
+      "title": "没想到魏群公开放话，韦世豪这回连带头大哥都当不了",
+      "angle": "川足名宿直接开火：球队需要你时你在哪？带头大哥不是耍狠能当的，韦世豪的性格短板被老江湖一句话戳穿，站队评论区",
+      "keywords": [
+        "Wei Qun",
+        "Wei Shihao",
+        "Sichuan football"
+      ],
+      "keywords_cn": [
+        "魏群",
+        "韦世豪",
+        "川足名宿"
+      ],
+      "content_type": "八卦趣事",
+      "score": 90,
+      "controversy_level": "high",
+      "target_emotion": "愤怒",
+      "resonance_angle": "名帅名宿沉浮",
+      "series_id": "无",
+      "why_pick": "名宿公开批评现役国脚，争议拉满",
+      "_category": "冲突舆情",
+      "_column_id": "re-dian-su-ping",
+      "_column_name": "热点速评",
+      "_column_icon": "🔥",
+      "_writing_style": "赛后快刀体",
+      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
+      "_word_count_range": [
+        400,
+        600
+      ],
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末说：'觉得我说得对的扣1，觉得我太极端的扣2，我先来：我扣1，因为...'",
+      "_topic_domain": "足球热点评论",
+      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
+      "_data_source_hint": "match_preferred",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_rank_id": "topic-1"
+    }
+  ],
+  "data_sources": {},
+  "supply_layers": {
+    "total": 2,
+    "counts": {
+      "一级·确定性": 0,
+      "二级·突发": 2,
+      "三级·软性": 0
+    },
+    "ratios": {
+      "一级·确定性": 0.0,
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
+    },
+    "targets": {
+      "一级·确定性": 30.0,
+      "二级·突发": 50.0,
+      "三级·软性": 20.0
+    },
+    "deviations": {
+      "一级·确定性": -30.0,
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
+    },
+    "unclassified": 0
+  },
+  "degrade_events": [
+    {
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
+      "数量": 1
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "2026-12-26-1-8c7b75",
+      "index": 1,
+      "title": "没想到长春亚泰留了他12年，吴亚轲续约到2027赛季",
+      "reasons": [
+        "合同金额(命中：合同、续约；含金额量词)"
+      ]
+    },
+    {
+      "id": "2026-12-26-2-a40d6f",
+      "index": 2,
+      "title": "没想到蓉城丢冠后，第一个开炮的是魏群，句句戳韦世豪心窝",
+      "reasons": [
+        "伤病(命中：缺阵)",
+        "争议指控(命中：禁赛)"
+      ]
+    }
+  ],
+  "type": "match_analysis",
+  "quota": {
+    "batch": "noon",
+    "max_articles": 2,
+    "uplifted": false,
+    "reason": null,
+    "requested_reason": null,
+    "normal_max": 2,
+    "uplift_max": 3,
+    "weekly_limit": 2,
+    "weekly_used": 2,
+    "detail": "常态 2 篇",
+    "source": "策略手册 第五章 / 完善计划 12.1"
+  },
+  "ranker_mode": "rule",
+  "batches_completed": [
+    "noon"
+  ],
+  "last_batch": "noon",
+  "last_updated": "2026-12-26 19:31:18"
+}
