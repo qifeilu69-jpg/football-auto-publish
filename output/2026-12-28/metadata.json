@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T13:53:21.848982",
+  "total_articles": 0,
+  "articles": [],
+  "topics": [
+    {
+      "title": "阿瑙托维奇曾拒广州5000万报价，后来海港给得太多竟没顶住",
+      "angle": "从当年拒广州报价到最终加盟海港，用金元足球时代的旧账照出外援来华的真实心态，老球迷看个唏嘘",
+      "keywords": [
+        "Arnautovic",
+        "Shanghai SIPG",
+        "Chinese Super League transfer",
+        "Guangzhou Evergrande offer"
+      ],
+      "keywords_cn": [
+        "阿瑙托维奇",
+        "上海海港",
+        "中超金元时代",
+        "广州队报价"
+      ],
+      "content_type": "八卦趣事",
+      "score": 90,
+      "controversy_level": "medium",
+      "target_emotion": "怀旧",
+      "resonance_angle": "老球迷身份认同",
+      "series_id": "old-fan-night",
+      "why_pick": "金元时代旧闻翻新，人名在前有故事有唏嘘",
+      "_category": "转会官宣",
+      "_column_id": "wu-jian-kuai-xun",
+      "_column_name": "午间快讯",
+      "_column_icon": "⚡",
+      "_writing_style": "群聊播报体",
+      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
+      "_word_count_range": [
+        300,
+        500
+      ],
+      "_interaction_type": "prediction_poll",
+      "_interaction_guidance": "文末放一个投票：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
+      "_topic_domain": "足球快讯",
+      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
+      "_data_source_hint": "match_preferred",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_rank_id": "topic-0"
+    }
+  ],
+  "data_sources": {},
+  "supply_layers": {
+    "total": 1,
+    "counts": {
+      "一级·确定性": 0,
+      "二级·突发": 1,
+      "三级·软性": 0
+    },
+    "ratios": {
+      "一级·确定性": 0.0,
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
+    },
+    "targets": {
+      "一级·确定性": 30.0,
+      "二级·突发": 50.0,
+      "三级·软性": 20.0
+    },
+    "deviations": {
+      "一级·确定性": -30.0,
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
+    },
+    "unclassified": 0
+  },
+  "degrade_events": [
+    {
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
+      "数量": 1
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "2026-12-28-1-9a0297",
+      "index": 1,
+      "title": "阿瑙托维奇自曝差点踢右后卫，沙利文凭什么拦下所有报价",
+      "reasons": [
+        "合同金额(命中：报价、合同；含金额量词)"
+      ]
+    }
+  ],
+  "type": "match_analysis",
+  "quota": {
+    "batch": "noon",
+    "max_articles": 2,
+    "uplifted": false,
+    "reason": null,
+    "requested_reason": null,
+    "normal_max": 2,
+    "uplift_max": 3,
+    "weekly_limit": 2,
+    "weekly_used": 0,
+    "detail": "常态 2 篇",
+    "source": "策略手册 第五章 / 完善计划 12.1"
+  },
+  "ranker_mode": "rule",
+  "batches_completed": [
+    "noon"
+  ],
+  "last_batch": "noon",
+  "last_updated": "2026-12-28 21:53:21"
+}
