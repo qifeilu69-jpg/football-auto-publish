@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 19:38",
+  "generated_at": "2026-12-28 21:53",
   "ok": true,
   "checks": [
     {
@@ -84,7 +84,7 @@
       "advisory": true,
       "summary": {
         "total": 19,
-        "this_week": 2,
+        "this_week": 0,
         "weekly_limit": 2,
         "within_limit": true,
         "by_reason": {
@@ -93,7 +93,7 @@
         "incomplete": []
       },
       "detail": [
-        "累计 19 条加发，本周 2/2",
+        "累计 19 条加发，本周 0/2",
         "按原因：{'thursday_boost': 19}",
         "留痕字段完整 ✅"
       ]
@@ -108,6 +108,7 @@
       "manual_violations": [],
       "daily_over": [],
       "daily_under": [
+        "2026-12-27 日合计 1 篇",
         "2026-12-25 日合计 2 篇",
         "2026-12-23 日合计 3 篇",
         "2026-12-21 日合计 1 篇",
@@ -116,8 +117,7 @@
         "2026-12-18 日合计 4 篇",
         "2026-12-17 日合计 5 篇",
         "2026-12-16 日合计 3 篇",
-        "2026-12-15 日合计 1 篇",
-        "2026-12-14 日合计 2 篇"
+        "2026-12-15 日合计 1 篇"
       ],
       "recent_batch_violations": [],
       "detail": [
