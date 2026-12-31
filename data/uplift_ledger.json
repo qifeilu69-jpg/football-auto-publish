@@ -159,6 +159,14 @@
       "articles": 0,
       "note": "",
       "recorded_at": "2026-12-31 07:13:49"
+    },
+    {
+      "date": "2026-12-31",
+      "batch": "noon",
+      "reason": "thursday_boost",
+      "articles": 0,
+      "note": "",
+      "recorded_at": "2026-12-31 12:47:08"
     }
   ]
 }
