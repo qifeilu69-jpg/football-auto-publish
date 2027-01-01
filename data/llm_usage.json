@@ -4,10 +4,10 @@
     "prompt_tokens": 584,
     "completion_tokens": 1235,
     "total_tokens": 123819,
-    "fail_streak": 62,
+    "fail_streak": 64,
     "free_quota_pct": 87.8,
     "free_quota_expires_at": "2027-08-11 11:04:10",
-    "last_fail_at": "2026-12-31T20:45:53+08:00"
+    "last_fail_at": "2027-01-01T21:22:29+08:00"
   },
   "deepseek-v4-flash-202605": {
     "prompt_tokens": 172392,
@@ -30,10 +30,10 @@
     "prompt_tokens": 335,
     "completion_tokens": 1728,
     "total_tokens": 36063,
-    "fail_streak": 86,
+    "fail_streak": 88,
     "free_quota_pct": 96.6,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-31T20:47:08+08:00"
+    "last_fail_at": "2027-01-01T21:23:35+08:00"
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
     "prompt_tokens": 577616,
@@ -55,19 +55,19 @@
     "prompt_tokens": 219729,
     "completion_tokens": 71182,
     "total_tokens": 431000,
-    "fail_streak": 84,
+    "fail_streak": 86,
     "free_quota_pct": 56.9,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-31T20:46:47+08:00"
+    "last_fail_at": "2027-01-01T21:23:06+08:00"
   },
   "kimi-k2.8-preview": {
     "prompt_tokens": 6481,
     "completion_tokens": 5734,
     "total_tokens": 523000,
-    "fail_streak": 81,
+    "fail_streak": 83,
     "free_quota_pct": 47.7,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-31T20:46:44+08:00"
+    "last_fail_at": "2027-01-01T21:23:02+08:00"
   },
   "hy4-preview": {
     "prompt_tokens": 0,
@@ -108,10 +108,10 @@
     "prompt_tokens": 198838,
     "completion_tokens": 76100,
     "total_tokens": 592038,
-    "fail_streak": 3,
+    "fail_streak": 5,
     "free_quota_pct": 60.7,
     "free_quota_expires_at": "2027-09-27 10:07:07",
-    "last_fail_at": "2026-12-31T20:44:57+08:00"
+    "last_fail_at": "2027-01-01T21:21:00+08:00"
   },
   "mimo-v2.6-pro": {
     "prompt_tokens": 224826,
@@ -134,10 +134,10 @@
     "prompt_tokens": 4384,
     "completion_tokens": 4689,
     "total_tokens": 9073,
-    "fail_streak": 59,
+    "fail_streak": 61,
     "free_quota_pct": 100.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
-    "last_fail_at": "2026-12-31T20:45:10+08:00"
+    "last_fail_at": "2027-01-01T21:21:42+08:00"
   },
   "kimi-k3.1-pro-highspeed": {
     "prompt_tokens": 37557,
